@@ -2,6 +2,10 @@
 
 **Patty5 Games | v1.0.0 | Nuclear Option 0.35.4 | Single-player only**
 
+<p align="center">
+  <img src="JuggernautClassCarrier-poster.png" alt="Juggernaut Class Carrier — Patty5 Games cover artwork" width="800">
+</p>
+
 Bring flat-deck catapult-assisted takeoffs to Nuclear Option. Juggernaut is a separate mission-editor carrier variant that uses the stock carrier installed with your game. The mod adds its own deck equipment and procedural markings at runtime, leaving the stock Hyperion untouched by default.
 
 ## Features
@@ -43,7 +47,7 @@ The config file is `BepInEx/config/patty5.carrier.catapultlab.cfg`. Restart the 
 - `[Display] AnimateBlastDeflector`, `ShowDeckSteam`, `DetailedDeckArt`: cosmetic settings.
 - `[Carrier] EnableSecondaryCatapult`: enable CAT 2 (on by default).
 
-**Single-player only.** Catapult forces and runtime deck conversion are disabled in multiplayer; no AI or simultaneous multi-aircraft catapult service is provided. Do not use Juggernaut missions in multiplayer. Deflectors are visual only, not protective collision or damage shields. CAT 2 is omitted if runtime layout verification fails; CAT 1 remains available. Supported aircraft must meet the deck-contact and launch-envelope checks; a 200-knot release is not guaranteed if the pilot aborts, the deck ends prematurely, or conditions exceed the limits. Later game versions may break the mod.
+**Single-player only in v1.0.0. Multiplayer support is planned for a future update; there is no release date yet.** Catapult forces and runtime deck conversion are disabled in multiplayer; no AI or simultaneous multi-aircraft catapult service is provided. Do not use Juggernaut missions in multiplayer. Deflectors are visual only, not protective collision or damage shields. CAT 2 is omitted if runtime layout verification fails; CAT 1 remains available. Supported aircraft must meet the deck-contact and launch-envelope checks; a 200-knot release is not guaranteed if the pilot aborts, the deck ends prematurely, or conditions exceed the limits. Later game versions may break the mod.
 
 ## Uninstall
 
